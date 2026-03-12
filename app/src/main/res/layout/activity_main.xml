@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_welcome_user"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome User"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Question 1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. What is the capital of France?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rg_q1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q1_opt1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="London"/>
+            <RadioButton android:id="@+id/q1_opt2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Berlin"/>
+            <RadioButton android:id="@+id/q1_opt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Paris"/>
+            <RadioButton android:id="@+id/q1_opt4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Madrid"/>
+        </RadioGroup>
+
+        <!-- Question 2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Which planet is known as the Red Planet?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rg_q2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q2_opt1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Earth"/>
+            <RadioButton android:id="@+id/q2_opt2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mars"/>
+            <RadioButton android:id="@+id/q2_opt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jupiter"/>
+            <RadioButton android:id="@+id/q2_opt4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Venus"/>
+        </RadioGroup>
+
+        <!-- Question 3 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. What is the largest mammal in the world?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rg_q3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q3_opt1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Elephant"/>
+            <RadioButton android:id="@+id/q3_opt2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Blue Whale"/>
+            <RadioButton android:id="@+id/q3_opt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Giraffe"/>
+            <RadioButton android:id="@+id/q3_opt4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Shark"/>
+        </RadioGroup>
+
+        <!-- Question 4 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Who wrote 'Romeo and Juliet'?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rg_q4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q4_opt1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Charles Dickens"/>
+            <RadioButton android:id="@+id/q4_opt2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="William Shakespeare"/>
+            <RadioButton android:id="@+id/q4_opt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mark Twain"/>
+            <RadioButton android:id="@+id/q4_opt4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jane Austen"/>
+        </RadioGroup>
+
+        <!-- Question 5 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. What is the boiling point of water?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/rg_q5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/q5_opt1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="90°C"/>
+            <RadioButton android:id="@+id/q5_opt2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100°C"/>
+            <RadioButton android:id="@+id/q5_opt3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="110°C"/>
+            <RadioButton android:id="@+id/q5_opt4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="120°C"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btn_submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="32dp"/>
+
+    </LinearLayout>
+</ScrollView>
